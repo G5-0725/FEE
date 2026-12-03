@@ -1,0 +1,22 @@
+ques describe any 3 apps created in class(what app and what i have learned there)
+min 25 words long
+ans should include routing,global state management,notification,pagination,api,supabase,
+authentication system
+
+App 1 – Movie App
+I fetched and displayed movie data using an API.
+I used routing to move between the home page and the details page. 
+I used Zustand for global state management. 
+It shares data across components without passing props again and again.
+
+App 2 – Student Management App
+I used Supabase to add, update, delete, and display student records. 
+Supabase keeps the data saved after refresh. 
+I built sign-up and login with an authentication system, so only registered users can access records. 
+Global state management shares student data across pages.
+
+App 3 – Notes Management App
+I used CRUD operations to create, edit, delete, and save notes. 
+Supabase stores the notes safely in a database. 
+Authentication keeps each user's notes private. 
+Routing helps users move between the notes list and the editor page.
