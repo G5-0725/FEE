@@ -1,0 +1,98 @@
+notes app
+q1 which files are there in notes app
+The files in our project are AddForm.jsx, App.jsx, Home.jsx, index.css, main.jsx, Notes.jsx, 
+Protected.jsx, Session.jsx, SignIn.jsx, SignUp.jsx, Students.jsx, StudentsApp.jsx, 
+supabaseClient.js, UpdateForm.jsx, useAuthStore.js, useNotesStore.js, and useStudentStore.js.
+
+q2 what is the need of those files
+Our Notes App is developed using React.js and Supabase. It allows users to create an account, 
+log in, add notes, view notes, update notes, and delete notes. We have used Zustand for global 
+state management and React Router for navigation.
+
+q3 describe what is written  there in each files
+1. main.jsx
+The main.jsx file is the entry point of our React application. It renders the main App component 
+using ReactDOM.Without this file, our React application cannot start.
+
+2. App.jsx
+The App.jsx file is the main component of our application. It manages routing and navigation 
+between different pages. It connects components such as Home, SignIn, SignUp, and Protected. 
+We use React Router to navigate between pages without refreshing the entire website.
+
+3. Home.jsx
+The Home.jsx file represents the home page of our application. It provides the main interface 
+that users see after opening the application. It can connect the Notes component and provide 
+access to the notes functionality.
+
+4. index.css
+The index.css file contains the styling of our application. It defines background colors, fonts, 
+buttons, input fields, margins, padding, and layouts. It makes our application look attractive 
+and user-friendly.
+
+5. Notes.jsx
+The Notes.jsx file is responsible for displaying the notes saved by the user. It fetches notes 
+from the Supabase database and displays their titles and content. It also provides options to 
+edit and delete existing notes.
+
+6. AddForm.jsx
+The AddForm.jsx file is used to add new notes to our application. It contains input fields for 
+entering the note title and content. When the user clicks the Add button, the note is saved in 
+the Supabase database.
+
+7. UpdateForm.jsx
+The UpdateForm.jsx file is used to edit existing notes. It displays the previous note information 
+in editable fields. When the user changes the title or content and clicks the Update button, 
+the updated information is saved in the database.
+
+8. useNotesStore.js
+The useNotesStore.js file manages the notes data using Zustand. It stores the notes in a global 
+state and contains functions for adding, fetching, updating, and deleting notes. It helps different 
+components access and manage notes without passing data through multiple components.
+
+9. SignIn.jsx
+The SignIn.jsx file provides the login functionality. It contains email and password input fields. 
+When the user enters their credentials and clicks the Login button, Supabase Authentication verifies 
+the details and allows the user to access the application.
+
+10. SignUp.jsx
+The SignUp.jsx file is used for user registration. It contains the registration form where new users 
+enter their details, such as email and password. It uses the Supabase signUp() function to create a 
+new user account.
+
+11. Session.jsx
+The Session.jsx file manages the authentication session of the user. It checks whether the user is 
+already logged in by using getSession(). It also uses onAuthStateChange() to detect login and logout 
+activities. It updates the authentication state whenever the user's session changes.
+
+12. Protected.jsx
+The Protected.jsx file is used to protect private routes of our application. It checks whether the 
+user is authenticated or not. If the user is logged in, it allows access to the protected page. 
+Otherwise, it redirects the user to the Sign In page.
+
+13. supabaseClient.js
+The supabaseClient.js file establishes the connection between our React application and Supabase. It 
+imports the createClient function and uses the Supabase project URL and publishable key to create a 
+Supabase client. This client allows our application to perform database operations and authentication.
+
+14. useAuthStore.js
+The useAuthStore.js file manages authentication information using Zustand. It stores the currently 
+logged-in user's information and provides functions to update or clear the authentication state. 
+It allows different components to access the user's information globally.
+
+15. Students.jsx
+The Students.jsx file manages student records. It allows users to add, display, update, and delete 
+student information from the database.
+
+16. StudentsApp.jsx
+The StudentsApp.jsx file is the main component of the Student application. It connects the different 
+student-related components and manages the student application's interface.
+
+17. useStudentStore.js
+The useStudentStore.js file manages student data using Zustand. It contains the state and functions 
+required to perform CRUD operations on student records.
+
+q4 describe flow of the system
+First, the user opens the Notes App and signs up or logs in using Supabase Authentication. After 
+successful login, the Protected component allows access to the Home page. The user can add, view, 
+update, and delete notes using CRUD operations. All notes are stored in the Supabase database and 
+managed using Zustand.
